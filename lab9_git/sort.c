@@ -1,3 +1,5 @@
+#include <stdio.h>
+
 void bubble_sort(int arr[], int n) {
     for (int i = 0; i < n - 1; i++) {
         int swapped = 0;
@@ -15,4 +17,11 @@ void bubble_sort(int arr[], int n) {
             break;
         }
     }
+}
+
+int main() {
+    int a[] = {4, 0};
+    int n = sizeof(a) / sizeof(a[0]);
+    bubble_sort(a, n);
+    return 0;
 }
